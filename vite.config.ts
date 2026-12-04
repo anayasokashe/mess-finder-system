@@ -7,7 +7,6 @@ export default defineConfig(() => {
   return {
     base: '/mess-finder-system/',
     plugins: [react(), tailwindcss()],
-    plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
