@@ -1,0 +1,6 @@
+{
+  "name": "Mess Finding System",
+  "description": "Find your daily meal sorted. Discover, compare, save, and contact authentic Maharashtrian student messes in Kasba Bawda, Kolhapur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
